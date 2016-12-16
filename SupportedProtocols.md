@@ -190,6 +190,92 @@ For more recent additions as well as a history of when each protocol was introdu
 | Zoom | |
 | Zynga | |
 
+| UDP Protocols | Category |
+| ------------- | -------- |
+| 360.cn | |
+| Aachen Scan | |
+| AcerCloud | |
+| Akamai | |
+| Akamai Bulk Transfer | |
+| All Seeing Eye | |
+| Amanda | |
+| Apple Facetime Initialisation | |
+| Ares | |
+| ARMA Server | |
+| ARMA3 Server | |
+| Avast Secure DNS | |
+| BackWeb | | 
+| BACnet | |
+| Baidu Yun P2P | |
+| Battlefield | |
+| BitTorrent DHT | |
+| BitTorrent Sync | | 
+| BJNP | |
+| BMDP | |
+| Call of Duty | |
+| Canon MNFP | |
+| Checkpoint RDP | |
+| CIRN Probe | |
+| Cisco IPSec | |
+| Cisco SSL VPN | |
+| Counterstrike GO | |
+| DCC | |
+| Demonware | |
+| DHCP | |
+| Diablo 2 | |
+| Dianping | |
+| DirectConnect | |
+| Discord | |
+| DNS | |
+| DOTA2 | |
+| Driveshare | |
+| DTLS | |
+| eMule | |
+| Ensemble Online | |
+| Epson | |
+| ESP Encapsulation | |
+| FASP | |
+| Forticlient SSL VPN | |
+| Fortinet Updates | |
+| Freechal | |
+| Funshion | |
+| Gamespy | |
+| Garena | |
+| Gnutella | |
+| Gnutella 2 | |
+| GPRS Tunnel | |
+| GSM | |
+| H1Z1 | |
+| HalfLife | |
+| Hamachi | |
+| Heroes and Generals | |
+| IBM DB2 | |
+| ICP | |
+| iMesh | |
+| IPMsg | |
+| IPv6 over UDP | |
+| ISAKMP | |
+| Jedi | |
+| Jedi Academy | |
+| Kademlia | |
+| Kankan | |
+| Kaspersky | |
+| Kazaa | |
+| Kugou | |
+| L2TP | |
+| LanSync | |
+| LDAP AD | |
+| League of Legends | |
+| Line | |
+| Linkproof | |
+| mDNS | |
+| Medal of Honour | |
+| MP2P | |
+| MSN Cache | |
+| MSN Video | |
+| MS Office Mac | |
+| MTA | |
+| NAT-PMP | |
 
 
 
