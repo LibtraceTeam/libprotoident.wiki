@@ -7,7 +7,7 @@ Many of the trace sets on [WITS](http://wand.net.nz/wits), for instance, are tru
 **Download the latest release of libprotoident [here](http://research.wand.net.nz/software/libprotoident.php)**
 
 ## Libprotoident Documentation
-* [ChangeLog | ChangeLog]
-* [List of Supported Application Protocols | SupportedProtocols]
-* [List of Supported Application Categories | SupportedCategories]
+* [[ChangeLog | ChangeLog]]
+* [[List of Supported Application Protocols | SupportedProtocols]]
+* [[List of Supported Application Categories | SupportedCategories]]
 
