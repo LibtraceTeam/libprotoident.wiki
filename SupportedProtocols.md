@@ -249,6 +249,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | HalfLife | |
 | Hamachi | |
 | Heroes and Generals | |
+| Heroes of Newerth | |
 | IBM DB2 | |
 | ICP | |
 | iMesh | |
@@ -276,6 +277,84 @@ For more recent additions as well as a history of when each protocol was introdu
 | MS Office Mac | |
 | MTA | |
 | NAT-PMP | |
-
+| Netbios | |
+| Netcore Scan | |
+| Netflow | |
+| Neverwinter Nights | |
+| Noction | |
+| NOE | |
+| Norton | |
+| NTP | |
+| NTP Reflection Attack | |
+| Opaserv | |
+| OpenVPN | |
+| Orbit | |
+| Overwatch | |
+| Pando | |
+| Planetside 2 | |
+| Playstation Network | |
+| PPLive | |
+| PPStream | |
+| Punkbuster | |
+| Pyzor | |
+| QQ | |
+| QQ Live | |
+| QQ PC Manager | |
+| Quake | | 
+| QUIC | |
+| Radius | |
+| RealPlayer | |
+| Roblox | |
+| Robocraft | |
+| RTCP | |
+| RTMFP | |
+| RTP | |
+| San Andreas Multiplayer | |
+| Second Life | |
+| Serialnumberd | |
+| SIP | |
+| Skype | |
+| SLP | |
+| SNMP | |
+| Sopcast | |
+| Spamfighter | |
+| Spotify Broadcast | |
+| SQL Worm | |
+| SSDP | |
+| Starcraft | |
+| Steam Friends | |
+| Steam Local Broadcast | |
+| Steam | |
+| Storm Worm | |
+| STUN | |
+| Syslog | |
+| Teamspeak | |
+| Teamviewer | |
+| Teredo | |
+| TFTP | |
+| THQ Games | |
+| Traceroute | |
+| Tremulous | |
+| TVAnts | |
+| Unreal | |
+| Ventrilo | |
+| Viber | |
+| Vivox | |
+| VXWorks Exploit | |
+| Warthunder | |
+| Wechat | |
+| Windows Messenger | |
+| Wolfenstein: Enemy Territory | |
+| Worm 22105 | |
+| XFire P2P | |
+| XLSP | |
+| Xunlei JSQ | |
+| Xunlei | |
+| Xunyou | |
+| Youdao Dictionary | |
+| Youku | |
+| YY | |
+| ZeroAccess Trojan | |
+| Zoom | |
 
 
