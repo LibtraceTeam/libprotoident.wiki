@@ -1,6 +1,6 @@
 For ChangeLog entries prior to version 2.0.10, please see [our old trac page](http://wand.net.nz/trac/libprotoident/wiki/ChangeLog).
 
-## libprotoident-2.0.10 (Coming soon!)
+## libprotoident-2.0.10 (2017-01-06)
 
 ### Bug Fixes
  * Fixed bug where TCP keep alive packets were being treated as payload bearing.
