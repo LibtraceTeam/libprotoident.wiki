@@ -28,6 +28,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * Gears of War
  * Glupteba Malware
  * Gordon Ramsey Dash
+ * GoToMeeting
  * Graal Online Era
  * Halo Online
  * Heroes of the Storm
