@@ -63,6 +63,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
 ### Improved Protocols
  * 360 Safeguard
  * BaiduYun P2P
+ * DOTA2
  * Facebook Zero
  * Kakao
  * Minecraft
