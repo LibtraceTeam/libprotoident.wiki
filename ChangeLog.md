@@ -1,5 +1,89 @@
 For ChangeLog entries prior to version 2.0.10, please see [our old trac page](http://wand.net.nz/trac/libprotoident/wiki/ChangeLog).
 
+## libprotoident-2.0.11 (Coming soon)
+IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and libflowmanager 3, due to the new parallel support. The tools in this release will NOT build against older versions of these libraries.
+
+### Bug Fixes
+ * Fixed bad length calculation when matching Taobao.
+
+### New Features
+ * lpi_protoident, lpi_find_unknown and lpi_arff tools are now compatible with parallel libtrace, so can achieve much better performance when reading from parallel-capable input sources.
+
+### New protocols
+ * 360 Safeguard P2P
+ * 4D
+ * Ace Stream
+ * appear.in
+ * Ark: Survival Evolved
+ * Bitcoin
+ * Black Desert Online
+ * Chivalry
+ * Destiny
+ * Dianshijia
+ * Dogecoin
+ * Douyu
+ * Doyo P2P
+ * Facebook TURN
+ * Fuckcoin
+ * Gears of War
+ * Glupteba Malware
+ * Gordon Ramsey Dash
+ * Graal Online Era
+ * Halo Online
+ * Heroes of the Storm
+ * IDriveSync
+ * LifeForge
+ * Maplestory China
+ * N2Ping
+ * NDT Throughput Test
+ * Netcat CCTV UDP
+ * Nintendo
+ * ourWorld
+ * Panda.tv
+ * Portmap RPC
+ * PS4 Remote Play
+ * QCloud Interactive Live Video
+ * QQ Weiqi
+ * RDP over UDP
+ * RealVNC
+ * Relay
+ * Star Citizen
+ * Steam In Home Broadcast
+ * Tencent WNS
+ * The Crew
+ * Tom Clancy's The Division
+ * TurboVPN
+ * Twitcasting
+ * Ubisoft Games
+ * Vainglory
+ * VPN Master
+ * Webex
+
+### Improved Protocols
+ * 360 Safeguard
+ * BaiduYun P2P
+ * Facebook Zero
+ * Kakao
+ * Minecraft
+ * Mongo
+ * Notes RPC
+ * NTP Reflection
+ * PPStream
+ * QQ Live
+ * RTMP
+ * Runescape
+ * Viber
+ * Vivox
+ * Wechat
+ * WhatsApp
+ * Xunlei
+ * Zoom
+
+## New File Signatures
+ * LZMA
+ * TIFF
+ * VBSP
+
 ## libprotoident-2.0.10 (2017-01-06)
 
 ### Bug Fixes
