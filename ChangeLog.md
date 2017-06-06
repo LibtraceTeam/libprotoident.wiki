@@ -50,6 +50,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * Relay
  * Star Citizen
  * Steam In Home Broadcast
+ * Tanki X
  * Tencent WNS
  * The Crew
  * Tom Clancy's The Division
@@ -76,6 +77,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * Runescape
  * Viber
  * Vivox
+ * Warthunder
  * Wechat
  * WhatsApp
  * Xunlei
