@@ -18,6 +18,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * Bitcoin
  * Black Desert Online
  * Chivalry
+ * Crossout
  * Destiny
  * Dianshijia
  * Dogecoin
@@ -33,6 +34,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * Halo Online
  * Heroes of the Storm
  * IDriveSync
+ * IPSharkk
  * LifeForge
  * Maplestory China
  * N2Ping
