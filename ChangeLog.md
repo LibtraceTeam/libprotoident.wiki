@@ -59,6 +59,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * TurboVPN
  * Twitcasting
  * Ubisoft Games
+ * Umeye
  * Vainglory
  * VPN Master
  * Webex
