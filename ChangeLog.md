@@ -40,6 +40,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * N2Ping
  * NDT Throughput Test
  * Netcat CCTV UDP
+ * .NET MFP
  * Nintendo
  * ourWorld
  * Panda.tv
