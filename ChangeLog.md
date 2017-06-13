@@ -51,6 +51,8 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * RDP over UDP
  * RealVNC
  * Relay
+ * Rising Storm
+ * Speedin
  * Star Citizen
  * Steam In Home Broadcast
  * Tanki X
@@ -75,6 +77,8 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * Mongo
  * Notes RPC
  * NTP Reflection
+ * OpenVPN
+ * PPLive
  * PPStream
  * QQ Live
  * RTMP
