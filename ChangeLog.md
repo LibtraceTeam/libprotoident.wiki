@@ -18,6 +18,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * Bitcoin
  * Black Desert Online
  * Chivalry
+ * Crossfire
  * Crossout
  * Destiny
  * Dianshijia
