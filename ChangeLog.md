@@ -20,6 +20,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * Chivalry
  * Crossfire
  * Crossout
+ * Dash
  * Destiny
  * Dianshijia
  * Dogecoin
@@ -73,6 +74,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * BaiduYun P2P
  * DOTA2
  * Facebook Zero
+ * Forticlient SSL VPN
  * Kakao
  * Minecraft
  * Mongo
@@ -84,6 +86,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * QQ Live
  * RTMP
  * Runescape
+ * Speedtest
  * Viber
  * Vivox
  * Warthunder
@@ -93,6 +96,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * Zoom
 
 ## New File Signatures
+ * CoralReef trace files
  * LZMA
  * TIFF
  * VBSP
