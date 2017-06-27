@@ -20,6 +20,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * Chivalry
  * Crossfire
  * Crossout
+ * Dahua
  * Dash
  * Destiny
  * Dianshijia
@@ -29,6 +30,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * Facebook TURN
  * Fuckcoin
  * Gears of War
+ * GIOP
  * Glupteba Malware
  * Gordon Ramsey Dash
  * GoToMeeting
@@ -54,6 +56,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
  * RealVNC
  * Relay
  * Rising Storm
+ * Snap VPN
  * Speedin
  * Star Citizen
  * Steam In Home Broadcast
