@@ -13,6 +13,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Akamai | |
 | All Seeing Eye | |
 | AMP Throughput Test | |
+| appear.in | VOIP |
 | Apple Push Notification | |
 | Ares | |
 | Bad Baidu | |
