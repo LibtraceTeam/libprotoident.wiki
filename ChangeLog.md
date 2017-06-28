@@ -5,6 +5,7 @@ IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and l
 
 ### Bug Fixes
  * Fixed bad length calculation when matching Taobao.
+ * Fixed possible buffer overflow in output for libprotoident tools (Thanks to Jeroen Roovers for assisting with this).
 
 ### New Features
  * lpi_protoident, lpi_find_unknown and lpi_arff tools are now compatible with parallel libtrace, so can achieve much better performance when reading from parallel-capable input sources.
