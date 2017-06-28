@@ -5,17 +5,22 @@ For more recent additions as well as a history of when each protocol was introdu
 | TCP Protocols | Category |
 | ------------- | -------- |
 | 360 Safeguard | |
+| 4D | Databases |
+| Acestream | P2P |
 | AFP | |
 | Airdroid | |
+| AirMedia | Remote Access |
 | Akamai | |
 | All Seeing Eye | |
 | AMP Throughput Test | |
 | Apple Push Notification | |
 | Ares | |
 | Bad Baidu | |
+| Bitcoin | ECommerce |
 | BitTorrent | |
 | BitTorrent Extensions | |
 | BitTorrent Sync | |
+| Black Desert Online | Gaming |
 | Blizzard | |
 | CacaoWeb | |
 | Call of Duty | |
@@ -26,30 +31,40 @@ For more recent additions as well as a history of when each protocol was introdu
 | Clubbox | |
 | Conquer | |
 | CrashPlan | |
+| Crossfire TCP | |
 | Cryptic | |
 | CVS | |
+| Dash | ECommerce |
 | Dell Backup | |
+| Destiny | Gaming |
 | Diablo 3 | |
 | Dianping | |
 | DirectConnect | |
 | DNS | |
+| Dogecoin | ECommerce |
+| Douyu | Streaming |
 | Dueling Network | |
 | DVRNS | |
 | DXP | |
 | EA Games | |
 | eMule | |
 | Facebook Messenger | |
+| Facebook TURN | |
 | Final Fantasy XIV | |
 | Flash | |
 | Fring | |
 | FTP Control | |
 | FTP Data | |
+| Fuckcoin | ECommerce |
 | Funshion | |
 | Gamespy | |
+| GIOP | Remote Access |
 | Git | |
+| Glupteba | Malware |
 | Gnutella | |
 | Goku | |
 | Google Hangouts | |
+| Graal Online Era | Gaming |
 | Guild Wars 2 | |
 | Hamachi | |
 | Harveys | |
@@ -61,10 +76,12 @@ For more recent additions as well as a history of when each protocol was introdu
 | HTTP Tunnel | |
 | ICA | |
 | Id | |
+| IDriveSync | Cloud |
 | IMAP | |
 | IMAPS | |
 | iMesh | |
 | IPOP | | 
+| IPSharkk | Tunnelling |
 | IRC | |
 | Java Object Serialisation | |
 | Jedi | |
@@ -75,8 +92,10 @@ For more recent additions as well as a history of when each protocol was introdu
 | Kik | |
 | Kuaibo | |
 | LDAP | |
+| Lifeforge | Gaming |
 | Line | | 
 | LLP2P | |
+| Maplestory China | Gaming |
 | Maxicloud | |
 | Message4U | |
 | Minecraft | |
@@ -90,16 +109,20 @@ For more recent additions as well as a history of when each protocol was introdu
 | MySQL | |
 | Mzinga | |
 | NCSoft | |
+| NDT Throughput | Monitoring |
 | NetBIOS | |
 | Netcat CCTV | |
+| .NET MFP | Web |
 | NNTP | | 
 | NNTPS | |
 | Norton Backup | |
 | Notes RPC | |
 | Omegle | |
 | OpenVPN | |
+| OurWorld | Gaming |
 | Palringo | |
 | Paltalk | |
+| Panda TV | Streaming |
 | Pando | |
 | PDBox | |
 | POP3 | |
@@ -107,6 +130,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Postgresql | |
 | PPTP | |
 | PSN Store | |
+| QCloud ILVB | Streaming |
 | QQ | |
 | QQ Download | |
 | QQLive | |
@@ -114,7 +138,9 @@ For more recent additions as well as a history of when each protocol was introdu
 | Razor | |
 | RBLS | |
 | RDP | |
+| RealVNC | Remote Access |
 | Rejection | |
+| Relay | NAT Traversal |
 | Revolver NBLBT | |
 | RFB | |
 | RPC Scan | |
@@ -134,6 +160,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | SOCKS 4 | |
 | SOCKS 5 | |
 | SPDY | |
+| Speedin | Tunnelling |
 | SpeedTest | |
 | Spotify | |
 | SSH | |
@@ -142,6 +169,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | STUN | |
 | SUPL | |
 | SVN | |
+| Tanki X | Gaming |
 | Taobao | |
 | TDS | |
 | TeamViewer | |
@@ -159,7 +187,9 @@ For more recent additions as well as a history of when each protocol was introdu
 | Trackmania | |
 | Trion | |
 | Trojan.Win32.Generic!SB | |
+| Twitcasting | Streaming |
 | Twitch IRC | |
+| Vainglory | Gaming |
 | Viber | |
 | VodLocker | |
 | Warcraft 3 | |
@@ -167,9 +197,11 @@ For more recent additions as well as a history of when each protocol was introdu
 | WebLogic | |
 | WeChat | |
 | Weibo | |
+| Weiqi | Gaming |
 | WhatsApp | |
 | Whois | |
 | WinMX | |
+| WNS (Tencent) | Cloud |
 | World of Warcraft | |
 | Wuala | |
 | Xiami | |
@@ -193,6 +225,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | UDP Protocols | Category |
 | ------------- | -------- |
 | 360.cn | |
+| 360 Safeguard P2P | Security |
 | Aachen Scan | |
 | AcerCloud | |
 | Akamai | |
@@ -201,6 +234,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Amanda | |
 | Apple Facetime Initialisation | |
 | Ares | |
+| Ark Survival Evolved | Gaming |
 | ARMA Server | |
 | ARMA3 Server | |
 | Avast Secure DNS | |
@@ -215,19 +249,25 @@ For more recent additions as well as a history of when each protocol was introdu
 | Call of Duty | |
 | Canon MNFP | |
 | Checkpoint RDP | |
+| Chivalry | Gaming |
 | CIRN Probe | |
 | Cisco IPSec | |
 | Cisco SSL VPN | |
 | Counterstrike GO | |
+| Crossfire | Gaming |
+| Crossout | Gaming |
+| Dahua | Streaming |
 | DCC | |
 | Demonware | |
 | DHCP | |
 | Diablo 2 | |
 | Dianping | |
+| Dianshijia | P2P TV |
 | DirectConnect | |
 | Discord | |
 | DNS | |
 | DOTA2 | |
+| Doyo | P2P |
 | Driveshare | |
 | DTLS | |
 | eMule | |
@@ -241,15 +281,19 @@ For more recent additions as well as a history of when each protocol was introdu
 | Funshion | |
 | Gamespy | |
 | Garena | |
+| Gears of War | Gaming |
 | Gnutella | |
 | Gnutella 2 | |
+| GoToMeeting | VOIP |
 | GPRS Tunnel | |
 | GSM | |
 | H1Z1 | |
 | HalfLife | |
+| Halo Online | Gaming |
 | Hamachi | |
 | Heroes and Generals | |
 | Heroes of Newerth | |
+| Heroes of the Storm | Gaming |
 | IBM DB2 | |
 | ICP | |
 | iMesh | |
@@ -271,16 +315,20 @@ For more recent additions as well as a history of when each protocol was introdu
 | Linkproof | |
 | mDNS | |
 | Medal of Honour | |
+| Meraki Cloud | Cloud |
 | MP2P | |
 | MSN Cache | |
 | MSN Video | |
 | MS Office Mac | |
 | MTA | |
+| N2Ping | Tunnelling |
 | NAT-PMP | |
 | Netbios | |
+| Netcat CCTV UDP | Streaming |
 | Netcore Scan | |
 | Netflow | |
 | Neverwinter Nights | |
+| Nintendo | Gaming |
 | Noction | |
 | NOE | |
 | Norton | |
@@ -293,8 +341,10 @@ For more recent additions as well as a history of when each protocol was introdu
 | Pando | |
 | Planetside 2 | |
 | Playstation Network | |
+| Portmap RPC | Services |
 | PPLive | |
 | PPStream | |
+| PS4 Remote Play | Gaming |
 | Punkbuster | |
 | Pyzor | |
 | QQ | |
@@ -303,7 +353,10 @@ For more recent additions as well as a history of when each protocol was introdu
 | Quake | | 
 | QUIC | |
 | Radius | |
+| Ramsey Dash | Gaming |
+| RDP UDP | Remote Access |
 | RealPlayer | |
+| Rising Storm | Gaming |
 | Roblox | |
 | Robocraft | |
 | RTCP | |
@@ -315,14 +368,17 @@ For more recent additions as well as a history of when each protocol was introdu
 | SIP | |
 | Skype | |
 | SLP | |
+| Snap VPN | Tunnelling |
 | SNMP | |
 | Sopcast | |
 | Spamfighter | |
 | Spotify Broadcast | |
 | SQL Worm | |
 | SSDP | |
+| Star Citizen | Gaming |
 | Starcraft | |
 | Steam Friends | |
+| Steam In-home Broadcast | Gaming |
 | Steam Local Broadcast | |
 | Steam | |
 | Storm Worm | |
@@ -332,16 +388,22 @@ For more recent additions as well as a history of when each protocol was introdu
 | Teamviewer | |
 | Teredo | |
 | TFTP | |
+| The Crew | Gaming |
 | THQ Games | |
 | Traceroute | |
 | Tremulous | |
+| Turbo VPN | Tunnelling |
 | TVAnts | |
+| Ubisoft Games | Gaming |
+| Umeye | Streaming |
 | Unreal | |
 | Ventrilo | |
 | Viber | |
 | Vivox | |
+| VPN Master | Tunnelling |
 | VXWorks Exploit | |
 | Warthunder | |
+| Webex | VOIP |
 | Wechat | |
 | Windows Messenger | |
 | Wolfenstein: Enemy Territory | |
