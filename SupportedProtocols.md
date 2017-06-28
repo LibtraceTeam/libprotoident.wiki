@@ -1,4 +1,4 @@
-The following is a comprehensive list of application protocols recognised by libprotoident (as of the upcoming release: 2.0.10).
+The following is a comprehensive list of application protocols recognised by libprotoident (as of release: 2.0.11).
 
 For more recent additions as well as a history of when each protocol was introduced, see the [[ChangeLog | ChangeLog]].
 
