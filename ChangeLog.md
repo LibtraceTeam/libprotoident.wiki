@@ -1,5 +1,70 @@
 For ChangeLog entries prior to version 2.0.10, please see [our old trac page](http://wand.net.nz/trac/libprotoident/wiki/ChangeLog).
 
+## libprotoident-2.0.12 (coming soon)
+
+### Bug Fixes
+ * Fixed minor memory leak in `lpi_init_library()` -- thanks to Jiri Havranek for the patch that fixed this.
+
+### New Features
+ * Added a new category: IP Camera. Moved Netcat CCTV, Dahua and Umeye protocols into this category.
+
+### New Protocols
+ * Antcoin
+ * Baofeng
+ * Combat Arms
+ * Counterstrike 1.6
+ * Destiny UDP
+ * Douyu Chat
+ * Facebook CDN SSL
+ * Fliggy
+ * Foscam
+ * Gangs of Space
+ * JX3 Online
+ * Litecoin
+ * SAPRouter
+ * Smite
+ * StarLeaf
+ * TalesRunner
+ * Team Fortress 2
+ * TenFiveCoin
+ * Torchlight 2
+ * VMWare
+ * VPN Unlimited
+ * VPN Robot
+
+### Improved Protocols
+ * 360 P2P
+ * 4D
+ * Airdroid
+ * Baidu Yun P2P
+ * Cacaoweb
+ * Call of Duty
+ * Counterstrike: Global Offensive
+ * Dogecoin
+ * DOTA2
+ * Doyo
+ * Facebook TURN
+ * Gnutella
+ * Half Life
+ * IPSharkk
+ * Maplestory China
+ * Minecraft
+ * PPStream
+ * Quake
+ * RDP
+ * RTP
+ * Runescape
+ * Speedin
+ * Teamspeak
+ * The Crew
+ * Viber
+ * Warthunder
+ * WeChat
+ * Whatsapp
+ * Wolfenstein: Enemy Territory
+ * World of Warcraft
+ * Xunlei
+
 ## libprotoident-2.0.11 (2017-06-28)
 IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and libflowmanager 3, due to the new parallel support. The tools in this release will NOT build against older versions of these libraries.
 
