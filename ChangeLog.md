@@ -65,6 +65,11 @@ For ChangeLog entries prior to version 2.0.10, please see [our old trac page](ht
  * World of Warcraft
  * Xunlei
 
+### New File Signatures
+ * TTF
+ * TTCF
+ * REBASE
+
 ## libprotoident-2.0.11 (2017-06-28)
 IMPORTANT: The bundled libprotoident tools are now dependent on libtrace 4 and libflowmanager 3, due to the new parallel support. The tools in this release will NOT build against older versions of these libraries.
 
