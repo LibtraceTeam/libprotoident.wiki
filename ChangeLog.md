@@ -12,6 +12,7 @@ For ChangeLog entries prior to version 2.0.10, please see [our old trac page](ht
  * Antcoin
  * Baofeng
  * Combat Arms
+ * Combat Arms P2P
  * Counterstrike 1.6
  * Destiny UDP
  * Douyu Chat
