@@ -21,9 +21,11 @@ For ChangeLog entries prior to version 2.0.10, please see [our old trac page](ht
  * Gangs of Space
  * JX3 Online
  * Litecoin
+ * Panipani
  * SAPRouter
  * Smite
  * StarLeaf
+ * Stratum
  * TalesRunner
  * Team Fortress 2
  * TenFiveCoin
@@ -31,6 +33,7 @@ For ChangeLog entries prior to version 2.0.10, please see [our old trac page](ht
  * VMWare
  * VPN Unlimited
  * VPN Robot
+ * Wizard 101
 
 ### Improved Protocols
  * 360 P2P
