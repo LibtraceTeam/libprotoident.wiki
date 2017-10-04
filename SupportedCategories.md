@@ -15,6 +15,7 @@ For instance, if you were interested in the amount of P2P traffic on your networ
 | Files | LPI_CATEGORY_FILES | Non-P2P file transfer protocols | FTP Data |
 | Gaming | LPI_CATEGORY_GAMING | Game protocols | HalfLife |
 | ICMP | LPI_CATEGORY_ICMP | All ICMP traffic | ICMP |
+| IP Cameras | LPI_CATEGORY_IPCAMERAS | Remote surveillance over IP | Foscam |
 | Key Exchange | LPI_CATEGORY_KEY_EXCHANGE | Protocols for exchanging and managing cryptographic keys | ISAKMP |
 | Location | LPI_CATEGORY_LOCATION | Protocols for determining or sharing the location of a device | SUPL |
 | Logging | LPI_CATEGORY_LOGGING | Protocols for sending log messages to remote hosts | Syslog |
