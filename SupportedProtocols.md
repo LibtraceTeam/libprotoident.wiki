@@ -1,4 +1,4 @@
-The following is a comprehensive list of application protocols recognised by libprotoident (as of release: 2.0.11).
+The following is a comprehensive list of application protocols recognised by libprotoident (as of release: 2.0.12).
 
 For more recent additions as well as a history of when each protocol was introduced, see the [[ChangeLog | ChangeLog]].
 
@@ -13,10 +13,12 @@ For more recent additions as well as a history of when each protocol was introdu
 | Akamai | |
 | All Seeing Eye | |
 | AMP Throughput Test | |
+| Antcoin | ECommerce |
 | appear.in | VOIP |
 | Apple Push Notification | |
 | Ares | |
 | Bad Baidu | |
+| Baofeng | Streaming |
 | Bitcoin | ECommerce |
 | BitTorrent | |
 | BitTorrent Extensions | |
@@ -44,15 +46,18 @@ For more recent additions as well as a history of when each protocol was introdu
 | DNS | |
 | Dogecoin | ECommerce |
 | Douyu | Streaming |
+| Douyu Chat | Chat |
 | Dueling Network | |
 | DVRNS | |
 | DXP | |
 | EA Games | |
 | eMule | |
+| Facebook CDN SSL | Web |
 | Facebook Messenger | |
 | Facebook TURN | |
 | Final Fantasy XIV | |
 | Flash | |
+| Fliggy | ECommerce | 
 | Fring | |
 | FTP Control | |
 | FTP Data | |
@@ -86,6 +91,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | IRC | |
 | Java Object Serialisation | |
 | Jedi | |
+| JX3 Online | Gaming |
 | Kakao | |
 | Kankan | |
 | Kaseya | |
@@ -95,6 +101,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | LDAP | |
 | Lifeforge | Gaming |
 | Line | | 
+| Litecoin | ECommerce |
 | LLP2P | |
 | Maplestory China | Gaming |
 | Maxicloud | |
@@ -150,12 +157,14 @@ For more recent additions as well as a history of when each protocol was introdu
 | RTSP | |
 | Runescape | |
 | S7COMM | |
+| SAP Router | Services |
 | Second Life | |
 | Shoutcast | |
 | Silk Road Online | |
 | SIP | |
 | Skype | |
 | SMB | |
+| Smite | Gaming |
 | SMTP | |
 | SMTPS | |
 | SOCKS 4 | |
@@ -167,9 +176,11 @@ For more recent additions as well as a history of when each protocol was introdu
 | SSH | |
 | SSL/TLS | |
 | Steam | |
+| Stratum | ECommerce |
 | STUN | |
 | SUPL | |
 | SVN | |
+| TalesRunner | Gaming |
 | Tanki X | Gaming |
 | Taobao | |
 | TDS | |
@@ -179,6 +190,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Telnet | |
 | Telnet Exploit | |
 | Tencent Games | |
+| TenFiveCoin | ECommerce |
 | TenSafe | |
 | Tera | |
 | Tetris Online | |
@@ -192,7 +204,10 @@ For more recent additions as well as a history of when each protocol was introdu
 | Twitch IRC | |
 | Vainglory | Gaming |
 | Viber | |
+| VMWare | Cloud |
 | VodLocker | |
+| VPN Robot | Tunnelling |
+| VPN Unlimited | Tunnelling |
 | Warcraft 3 | |
 | Web Junk | |
 | WebLogic | |
@@ -202,6 +217,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | WhatsApp | |
 | Whois | |
 | WinMX | |
+| Wizard 101 | Gaming |
 | WNS (Tencent) | Cloud |
 | World of Warcraft | |
 | Wuala | |
@@ -242,6 +258,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | BackWeb | | 
 | BACnet | |
 | Baidu Yun P2P | |
+| Baofeng | Streaming |
 | Battlefield | |
 | BitTorrent DHT | |
 | BitTorrent Sync | | 
@@ -254,12 +271,16 @@ For more recent additions as well as a history of when each protocol was introdu
 | CIRN Probe | |
 | Cisco IPSec | |
 | Cisco SSL VPN | |
+| Combat Arms | Gaming |
+| Combat Arms P2P | Gaming |
+| Counterstrike 1.6 | Gaming |
 | Counterstrike GO | |
 | Crossfire | Gaming |
 | Crossout | Gaming |
 | Dahua | Streaming |
 | DCC | |
 | Demonware | |
+| Destiny | Gaming |
 | DHCP | |
 | Diablo 2 | |
 | Dianping | |
@@ -278,9 +299,11 @@ For more recent additions as well as a history of when each protocol was introdu
 | FASP | |
 | Forticlient SSL VPN | |
 | Fortinet Updates | |
+| Foscam | IP Cameras |
 | Freechal | |
 | Funshion | |
 | Gamespy | |
+| Gangs of Space | Gaming |
 | Garena | |
 | Gears of War | Gaming |
 | Gnutella | |
@@ -340,6 +363,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Orbit | |
 | Overwatch | |
 | Pando | |
+| Panipani | Gaming |
 | Planetside 2 | |
 | Playstation Network | |
 | Portmap RPC | Services |
@@ -369,6 +393,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | SIP | |
 | Skype | |
 | SLP | |
+| Smite | Gaming |
 | Snap VPN | Tunnelling |
 | SNMP | |
 | Sopcast | |
@@ -378,6 +403,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | SSDP | |
 | Star Citizen | Gaming |
 | Starcraft | |
+| StarLeaf | VOIP |
 | Steam Friends | |
 | Steam In-home Broadcast | Gaming |
 | Steam Local Broadcast | |
@@ -385,12 +411,14 @@ For more recent additions as well as a history of when each protocol was introdu
 | Storm Worm | |
 | STUN | |
 | Syslog | |
+| Team Fortress 2 | Gaming |
 | Teamspeak | |
 | Teamviewer | |
 | Teredo | |
 | TFTP | |
 | The Crew | Gaming |
 | THQ Games | |
+| Torchlight 2 | Gaming |
 | Traceroute | |
 | Tremulous | |
 | Turbo VPN | Tunnelling |
@@ -402,6 +430,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Viber | |
 | Vivox | |
 | VPN Master | Tunnelling |
+| VPN Robot | Tunnelling |
 | VXWorks Exploit | |
 | Warthunder | |
 | Webex | VOIP |
