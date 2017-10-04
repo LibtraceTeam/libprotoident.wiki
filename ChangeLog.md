@@ -50,6 +50,7 @@ For ChangeLog entries prior to version 2.0.10, please see [our old trac page](ht
  * Facebook TURN
  * Gnutella
  * Half Life
+ * Hearthstone
  * IPSharkk
  * Maplestory China
  * Minecraft
@@ -60,6 +61,7 @@ For ChangeLog entries prior to version 2.0.10, please see [our old trac page](ht
  * Runescape
  * Speedin
  * Teamspeak
+ * Teamviewer
  * The Crew
  * Viber
  * Warthunder
