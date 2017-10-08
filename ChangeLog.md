@@ -1,6 +1,6 @@
 For ChangeLog entries prior to version 2.0.10, please see [our old trac page](http://wand.net.nz/trac/libprotoident/wiki/ChangeLog).
 
-## libprotoident-2.0.12 (coming soon)
+## libprotoident-2.0.12 (2017-10-09)
 
 ### Bug Fixes
  * Fixed minor memory leak in `lpi_init_library()` -- thanks to Jiri Havranek for the patch that fixed this.
