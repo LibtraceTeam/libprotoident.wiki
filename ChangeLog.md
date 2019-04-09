@@ -1,5 +1,95 @@
 For ChangeLog entries prior to version 2.0.10, please see [our old trac page](http://wand.net.nz/trac/libprotoident/wiki/ChangeLog).
 
+## libprotoident-2.0.13 (2019-04-09)
+
+### Bug Fixes
+ * Fixed typo in rule for 4D
+ * Fixed bug where RSTs were being treated as valid sources of application payload
+ * Fixed incorrect label for Heroes of the Storm UDP traffic
+ * Fixed bugs in the rules for "The Division"
+
+### New Protocols
+ * 300 Heroes
+ * Assetto Corsa
+ * BW Sync and Share
+ * Cacaoweb UDP
+ * Chargen Exploit
+ * Contract Wars
+ * Dahua TCP
+ * DNF
+ * Feitwo
+ * Filenori
+ * Freefire
+ * G-Cafe Updater
+ * Ganglia
+ * Heliborne
+ * Heroes Evolved
+ * Heroes of the Storm TCP
+ * Holla
+ * IHexin
+ * IPFS
+ * Loadout
+ * King of Glory TCP
+ * King of Glory UDP
+ * Moonhunters
+ * Naver P2P
+ * No First Packet (for flows where the first packet was missed, but there was subsequent payload)
+ * No Machine
+ * NSQ
+ * Paladins
+ * Path of Exile
+ * QQ Speed TCP
+ * QQ Speed UDP
+ * Realm of the Mad God
+ * RRShare
+ * Rules of Survival
+ * SAS Zombie Assault 4
+ * Skyforge
+ * Speedify
+ * SSJJ
+ * Talesrunner UDP
+ * Tanki Online
+ * Tox
+ * Utherverse
+ * Zalo
+
+### Improved Protocols
+ * Acestream
+ * Black Desert Online
+ * Cacaoweb TCP
+ * Counterstrike: Global Offensive
+ * Crossfire
+ * Discord
+ * DOTA2
+ * Douyu
+ * DTLS
+ * Fliggy
+ * Foscam
+ * Google Hangouts
+ * Kaspersky
+ * Line UDP
+ * Minecraft
+ * MySQL
+ * Netcat CCTV
+ * Portmap RPC
+ * PPStream
+ * Quake Live
+ * QUIC
+ * Ramsey Dash
+ * RTP
+ * Speedin
+ * Starcraft
+ * STUN
+ * Teamviewer
+ * TenSafe
+ * Trion
+ * TURN
+ * Vainglory
+ * Warthunder
+ * WeChat
+ * WhatsApp
+ * World of Warcraft
+
 ## libprotoident-2.0.12 (2017-10-09)
 
 ### Bug Fixes
