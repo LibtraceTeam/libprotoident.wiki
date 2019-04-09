@@ -21,6 +21,7 @@ For instance, if you were interested in the amount of P2P traffic on your networ
 | Logging | LPI_CATEGORY_LOGGING | Protocols for sending log messages to remote hosts | Syslog |
 | Mail | LPI_CATEGORY_MAIL | Email protocols | SMTP |
 | Malware | LPI_CATEGORY_MALWARE | Viruses, trojans and other malware | Opaserv |
+| Message Queue | LPI_CATEGORY_MESSAGE_QUEUE | Protocols used by message queuing brokers | NSQ |
 | Mixed | LPI_CATEGORY_MIXED | Traffic that combines a request from one protocol with the response from another | Invalid BitTorrent |
 | Monitoring | LPI_CATEGORY_MONITORING | Network measurement and monitoring protocols | Traceroute |
 | NAT Traversal | LPI_CATEGORY_NAT | NAT traversal and hole punching protocols | STUN |
