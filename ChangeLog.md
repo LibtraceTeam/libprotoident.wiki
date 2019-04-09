@@ -8,6 +8,9 @@ For ChangeLog entries prior to version 2.0.10, please see [our old trac page](ht
  * Fixed incorrect label for Heroes of the Storm UDP traffic
  * Fixed bugs in the rules for "The Division"
 
+### New Categories
+ * Message Queue
+
 ### New Protocols
  * 300 Heroes
  * Assetto Corsa
@@ -28,9 +31,9 @@ For ChangeLog entries prior to version 2.0.10, please see [our old trac page](ht
  * Holla
  * IHexin
  * IPFS
- * Loadout
  * King of Glory TCP
  * King of Glory UDP
+ * Loadout
  * Moonhunters
  * Naver P2P
  * No First Packet (for flows where the first packet was missed, but there was subsequent payload)
