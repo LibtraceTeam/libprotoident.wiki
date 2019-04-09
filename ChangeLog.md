@@ -63,6 +63,7 @@ For ChangeLog entries prior to version 2.0.10, please see [our old trac page](ht
  * DOTA2
  * Douyu
  * DTLS
+ * Facebook TURN
  * Fliggy
  * Foscam
  * Google Hangouts
@@ -83,7 +84,6 @@ For ChangeLog entries prior to version 2.0.10, please see [our old trac page](ht
  * Teamviewer
  * TenSafe
  * Trion
- * TURN
  * Vainglory
  * Warthunder
  * WeChat
