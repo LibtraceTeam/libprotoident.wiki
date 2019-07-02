@@ -3,7 +3,7 @@ WAND maintains an (unofficial) Debian & Ubuntu apt repository on Bintray where w
 
 To enable the libprotoident repository for Debian or Ubuntu, run the following commands:
 
-    sudo apt-get install apt-transport-https curl
+    sudo apt-get install apt-transport-https curl lsb-release
     echo "deb https://dl.bintray.com/wand/general $(lsb_release -sc) main" | sudo tee -a /etc/apt/sources.list.d/wand.list
     echo "deb https://dl.bintray.com/wand/libtrace $(lsb_release -sc) main" | sudo tee -a /etc/apt/sources.list.d/wand.list
     echo "deb https://dl.bintray.com/wand/libflowmanager $(lsb_release -sc) main" | sudo tee -a /etc/apt/sources.list.d/wand.list
