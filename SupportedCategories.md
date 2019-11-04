@@ -11,6 +11,7 @@ For instance, if you were interested in the amount of P2P traffic on your networ
 | Cloud | LPI_CATEGORY_CLOUD | Cloud service protocols | Wuala |
 | Databases | LPI_CATEGORY_DATABASES | Database remote access protocols | MySQL |
 | E-commerce | LPI_CATEGORY_ECOMMERCE | Financial transaction protocols | TIP |
+| Educational | LPI_CATEGORY_EDUCATIONAL | Protocols for applications used as educational tools | ClassIn |
 | Encrypted | LPI_CATEGORY_ENCRYPT | Encrypted traffic which does not fall into another category | SSL / TLS |
 | Files | LPI_CATEGORY_FILES | Non-P2P file transfer protocols | FTP Data |
 | Gaming | LPI_CATEGORY_GAMING | Game protocols | HalfLife |
