@@ -1,4 +1,52 @@
 For ChangeLog entries prior to version 2.0.10, please see [our old trac page](http://wand.net.nz/trac/libprotoident/wiki/ChangeLog).
+## libprotoident-2.0.14 (soon)
+
+### Bug Fixes
+ * Fixed missing category string for "Message Queuing"
+
+### New Categories
+ * Educational
+
+### New Protocols
+ * Apple Remote Desktop
+ * Beam
+ * Call of Duty Mobile
+ * ClassIn TCP
+ * ClassIn UDP
+ * Cloudflare Warp
+ * ICEP
+ * Nvidia Gamestream
+ * QVOD UDP
+ * RabbitMQ
+ * Remote Manipulator
+ * Rocket League
+ * RR.tv
+ * VHD P2P
+ * Webex STUN
+ * Wireguard
+ * Yuanfudao
+
+### New File Signatures
+ * RIR delegation files
+
+### Improved Protocols
+ * Dahua TCP
+ * DTLS
+ * Filenori
+ * Forticlient SSL VPN
+ * IPFS
+ * Netcat CCTV UDP
+ * Nintendo
+ * OpenVPN
+ * Path of Exile
+ * QUIC
+ * RTP
+ * Second Life
+ * Speedin
+ * Smite
+ * WeChat
+ * World of Warcraft
+ * Zalo UDP
 
 ## libprotoident-2.0.13 (2019-04-09)
 
