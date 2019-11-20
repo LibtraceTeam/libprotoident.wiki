@@ -1,8 +1,11 @@
 For ChangeLog entries prior to version 2.0.10, please see [our old trac page](http://wand.net.nz/trac/libprotoident/wiki/ChangeLog).
-## libprotoident-2.0.14 (soon)
+## libprotoident-2.0.14 (2019-11-20)
 
 ### Bug Fixes
  * Fixed missing category string for "Message Queuing"
+
+### New Features
+ * Added `lpi_get_protocol_by_name()` API function to allow callers to find the protocol entity that matches a known name string (e.g. "HTTP"). Thanks to Jacob van Walraven for adding this feature.
 
 ### New Categories
  * Educational
@@ -42,8 +45,9 @@ For ChangeLog entries prior to version 2.0.10, please see [our old trac page](ht
  * QUIC
  * RTP
  * Second Life
- * Speedin
  * Smite
+ * Speedin
+ * Steam TCP
  * WeChat
  * World of Warcraft
  * Zalo UDP
