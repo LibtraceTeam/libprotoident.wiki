@@ -1,4 +1,4 @@
-The following is a comprehensive list of application protocols recognised by libprotoident (as of release: 2.0.13).
+The following is a comprehensive list of application protocols recognised by libprotoident (as of release: 2.0.14).
 
 For more recent additions as well as a history of when each protocol was introduced, see the [[ChangeLog | ChangeLog]].
 
@@ -20,6 +20,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Ares | |
 | Bad Baidu | |
 | Baofeng | Streaming |
+| Beam | ECommerce |
 | Bitcoin | ECommerce |
 | BitTorrent | |
 | BitTorrent Extensions | |
@@ -33,6 +34,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Chatango | |
 | Cisco VPN | |
 | Clash of Clans | |
+| ClassIn TCP | Educational |
 | Clubbox | |
 | Conquer | |
 | CrashPlan | |
@@ -87,6 +89,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | HTTP (Nonstandard) | |
 | HTTP Tunnel | |
 | ICA | |
+| ICEP | NAT Traversal |
 | Id | |
 | IDriveSync | Cloud |
 | IHexin | ECommerce |
@@ -157,6 +160,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | QQLive | |
 | QQ Speed Mobile TCP | Gaming |
 | QVOD | |
+| RabbitMQ | Message Queuing |
 | Razor | |
 | RBLS | |
 | RDP | |
@@ -164,9 +168,11 @@ For more recent additions as well as a history of when each protocol was introdu
 | RealVNC | Remote Access |
 | Rejection | |
 | Relay | NAT Traversal |
+| Remote Manipulator | Remote Access |
 | Revolver NBLBT | |
 | RFB | |
 | RPC Scan | |
+| RR.tv | P2P TV |
 | Rsync | |
 | RTMP | |
 | RTSP | |
@@ -224,6 +230,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Twitch IRC | |
 | Utherverse | Gaming |
 | Vainglory | Gaming |
+| VHD P2P | P2P |
 | Viber | |
 | VMWare | Cloud |
 | VodLocker | |
@@ -231,6 +238,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | VPN Unlimited | Tunnelling |
 | Warcraft 3 | |
 | Web Junk | |
+| Webex STUN | Tunnelling |
 | WebLogic | |
 | WeChat | |
 | Weibo | |
@@ -271,6 +279,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | All Seeing Eye | |
 | Amanda | |
 | Apple Facetime Initialisation | |
+| Apple Remote Desktop | Remote |
 | Ares | |
 | Ark Survival Evolved | Gaming |
 | ARMA Server | |
@@ -288,6 +297,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | BMDP | |
 | Cacaoweb UDP | P2P |
 | Call of Duty | |
+| Call of Duty Mobile | Gaming |
 | Canon MNFP | |
 | Chargen Exploit | Malware |
 | Checkpoint RDP | |
@@ -295,6 +305,8 @@ For more recent additions as well as a history of when each protocol was introdu
 | CIRN Probe | |
 | Cisco IPSec | |
 | Cisco SSL VPN | |
+| ClassIn UDP | Educational |
+| Cloudflare Warp | Tunnelling | 
 | Combat Arms | Gaming |
 | Combat Arms P2P | Gaming |
 | Contract Wars | Gaming |
@@ -392,6 +404,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Norton | |
 | NTP | |
 | NTP Reflection Attack | |
+| Nvidia Gamestream | Gaming |
 | Opaserv | |
 | OpenVPN | |
 | Orbit | |
@@ -413,13 +426,15 @@ For more recent additions as well as a history of when each protocol was introdu
 | QQ Speed Mobile UDP | Gaming |
 | Quake | | 
 | QUIC | |
+| QVOD UDP | P2P |
 | Radius | |
+| Raknet | Gaming |
 | Ramsey Dash | Gaming |
 | RDP UDP | Remote Access |
 | RealPlayer | |
 | Rising Storm | Gaming |
-| Roblox | |
 | Robocraft | |
+| Rocket League | Gaming |
 | RRShare | P2P |
 | RTCP | |
 | RTMFP | |
@@ -476,6 +491,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Webex | VOIP |
 | Wechat | |
 | Windows Messenger | |
+| Wireguard | Tunnelling |
 | Wolfenstein: Enemy Territory | |
 | Worm 22105 | |
 | XFire P2P | |
@@ -485,6 +501,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Xunyou | |
 | Youdao Dictionary | |
 | Youku | |
+| Yuanfudao | Streaming |
 | YY | |
 | Zalo | VOIP |
 | ZeroAccess Trojan | |
