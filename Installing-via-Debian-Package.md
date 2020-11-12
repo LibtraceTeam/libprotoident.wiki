@@ -1,14 +1,14 @@
 ## Getting the packages
-WAND maintains an (unofficial) Debian & Ubuntu apt repository on Bintray where we make packaged versions of our software available to the public.
+WAND maintains an (unofficial) Debian & Ubuntu apt repository on Cloudsmith where we make packaged versions of our software available to the public.
 
 To enable the libprotoident repository for Debian or Ubuntu, run the following commands:
 
-    sudo apt-get install apt-transport-https curl lsb-release
-    echo "deb https://dl.bintray.com/wand/general $(lsb_release -sc) main" | sudo tee -a /etc/apt/sources.list.d/wand.list
-    echo "deb https://dl.bintray.com/wand/libtrace $(lsb_release -sc) main" | sudo tee -a /etc/apt/sources.list.d/wand.list
-    echo "deb https://dl.bintray.com/wand/libflowmanager $(lsb_release -sc) main" | sudo tee -a /etc/apt/sources.list.d/wand.list
-    echo "deb https://dl.bintray.com/wand/libprotoident $(lsb_release -sc) main" | sudo tee -a /etc/apt/sources.list.d/wand.list
-    curl --silent "https://bintray.com/user/downloadSubjectPublicKey?username=wand" | sudo apt-key add -
+    sudo apt-get install apt-transport-https curl
+    curl -1sLf 'https://dl.cloudsmith.io/public/wand/libwandio/cfg/setup/bash.deb.sh' | sudo -E bash
+    curl -1sLf 'https://dl.cloudsmith.io/public/wand/libwandder/cfg/setup/bash.deb.sh' | sudo -E bash
+    curl -1sLf 'https://dl.cloudsmith.io/public/wand/libtrace/cfg/setup/bash.deb.sh' | sudo -E bash
+    curl -1sLf 'https://dl.cloudsmith.io/public/wand/libflowmanager/cfg/setup/bash.deb.sh' | sudo -E bash
+    curl -1sLf 'https://dl.cloudsmith.io/public/wand/libprotoident/cfg/setup/bash.deb.sh' | sudo -E bash
     sudo apt-get update
 
 Now you should be able to install the libprotoident packages using:
