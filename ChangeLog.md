@@ -1,4 +1,25 @@
 For ChangeLog entries prior to version 2.0.10, please see [our old trac page](http://wand.net.nz/trac/libprotoident/wiki/ChangeLog).
+## libprotoident-2.0.15 (2020-11-12)
+
+### New Features
+ * Added `lpi_get_category_by_protocol()` API function to return the corresponding category for a given protocol.
+ * Added `lpi_get_category_by_name()` API function.
+
+### New Protocols
+ * A-RTCP
+ * CIP I/O
+ * Ethernet/IP
+ * Ragnarok Online TCP
+ * Transocks
+
+### Improved Protocols
+ * Maple Story China
+ * NTP Reflection
+ * QUIC
+ * STUN
+ * Warthunder
+ * Zoom
+
 ## libprotoident-2.0.14 (2019-11-20)
 
 ### Bug Fixes
