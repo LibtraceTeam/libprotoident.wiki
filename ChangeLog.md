@@ -5,6 +5,9 @@ For ChangeLog entries prior to version 2.0.10, please see [our old trac page](ht
  * Added `lpi_get_category_by_protocol()` API function to return the corresponding category for a given protocol.
  * Added `lpi_get_category_by_name()` API function.
 
+### New Categories
+ * Industrial Control Systems
+
 ### New Protocols
  * A-RTCP
  * CIP I/O
