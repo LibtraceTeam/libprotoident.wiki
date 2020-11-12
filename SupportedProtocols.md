@@ -161,6 +161,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | QQ Speed Mobile TCP | Gaming |
 | QVOD | |
 | RabbitMQ | Message Queuing |
+| Ragnarok Online | Gaming |
 | Razor | |
 | RBLS | |
 | RDP | |
@@ -224,6 +225,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Tor | |
 | TPKT | |
 | Trackmania | |
+| Transocks | Tunnelling |
 | Trion | |
 | Trojan.Win32.Generic!SB | |
 | Twitcasting | Streaming |
@@ -284,6 +286,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Ark Survival Evolved | Gaming |
 | ARMA Server | |
 | ARMA3 Server | |
+| A-RTCP | Streaming |
 | Assetto Corsa | Gaming |
 | Avast Secure DNS | |
 | BackWeb | | 
@@ -302,6 +305,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Chargen Exploit | Malware |
 | Checkpoint RDP | |
 | Chivalry | Gaming |
+| CIP I/O | Industrial Control Systems |
 | CIRN Probe | |
 | Cisco IPSec | |
 | Cisco SSL VPN | |
@@ -333,6 +337,7 @@ For more recent additions as well as a history of when each protocol was introdu
 | Ensemble Online | |
 | Epson | |
 | ESP Encapsulation | |
+| Ethernet/IP | Industrial Control Systems |
 | FASP | |
 | Feitwo | P2P |
 | Forticlient SSL VPN | |
